@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+
+
+/* Añadimos esto para asegurar que el fondo siempre sea oscuro como en TradingView */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0e14;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Estilos para el Footer adaptados al diseño oscuro */
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+    color: #94a3b8;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: auto; /* Empuja el footer al final si hay espacio */
+    background-color: #131722;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    color: #94a3b8;
+    font-size: 1.25rem;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: #3b82f6; /* Azul brillante al pasar el ratón */
+}
