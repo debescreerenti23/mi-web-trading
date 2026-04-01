@@ -1,0 +1,29 @@
+### 3. Activar GitHub Pages en la web
+1.  Ve a tu repositorio en la web de GitHub.
+2.  Haz clic en la pestaña **Settings** (Ajustes).
+3.  En el menú de la izquierda, busca **Pages**.
+4.  En la sección **Build and deployment** > **Source**, cambia "Deploy from a branch" por **GitHub Actions**.
+
+### 4. Crear el archivo de "Instrucciones de Despliegue"
+Para que GitHub sepa cómo construir tu app de React, necesitamos crear un archivo especial:
+1.  En VS Code, crea una carpeta llamada `.github` (con el punto delante).
+2.  Dentro de esa, crea otra llamada `workflows`.
+3.  Dentro de `workflows`, crea un archivo llamado `deploy.yml`.
+4.  Pega este código (es el estándar para Vite):
+
+
+http://googleusercontent.com/immersive_entry_chip/1
+
+### 5. El paso final
+Sube este nuevo archivo a GitHub:
+```bash
+git add .
+git commit -m "Añadir workflow de despliegue"
+git push origin main
+
+**¿Qué pasará ahora?**
+Si vas a la pestaña **Actions** en tu GitHub, verás un proceso en marcha. Cuando termine (se ponga en verde), 
+vuelve a **Settings > Pages** y verás un mensaje que dice: *"Your site is live at..."* con tu enlace.
+
+¡Ya tienes tu propia plataforma de trading online profesional! Es una herramienta fantástica 
+para seguir aprendiendo programación y análisis de datos de forma segura. ¿Te ha funcionado el proceso?
